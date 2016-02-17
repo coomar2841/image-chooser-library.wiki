@@ -45,3 +45,51 @@ imageChooserManager.setImageChooserListener(new ImageChooserListener(){
          }
 });
 </pre>
+
+#### Video Chooser
+* For choosing a video - Single video
+<pre>
+VideoChooserManager videoChooserManager = new VideoChooserManager(this, ChooserType.REQUEST_PICK_VIDEO);
+videoChooserManager.setVideoChooserListener(new VideoChooserListener(){
+         @Override
+         public void onVideoChosen(final ChosenVideo video) {
+               // Do something
+         }
+ 
+         @Override
+         public void onError(final String reason){
+               // Do something
+         }
+
+         @Override
+         public void onVideosChosen(final ChosenVideos videos){
+               // Do something
+         }
+});
+</pre>
+For triggering multiple selection:
+<pre>
+    Bundle extras = new Bundle();
+    extras.putBoolean(Intent.EXTRA_ALLOW_MULTIPLE, true);
+    videoChooserManager.setExtras(extras);
+</pre>
+* For taking a video using the device's camera
+<pre>
+VideoChooserManager videoChooserManager = new VideoChooserManager(this, ChooserType.REQUEST_CAPTURE_VIDEO);
+videoChooserManager.setVideoChooserListener(new VideoChooserListener(){
+         @Override
+         public void onVideoChosen(final ChosenVideo video) {
+               // Do something
+         }
+ 
+         @Override
+         public void onError(final String reason){
+               // Do something
+         }
+
+         @Override
+         public void onVideosChosen(final ChosenVideos videos){
+               // Do nothing
+         }
+});
+</pre>
