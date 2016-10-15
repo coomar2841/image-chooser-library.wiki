@@ -2,19 +2,19 @@
 * For choosing an image - Single image
 ```java
 ImageChooserManager imageChooserManager = new ImageChooserManager(this, ChooserType.REQUEST_PICK_PICTURE);
-imageChooserManager.setImageChooserListener(new ImageChooserListener(){
+imageChooserManager.setImageChooserListener(new ImageChooserListener() {
          @Override
          public void onImageChosen(final ChosenImage image) {
                // Do something
          }
  
          @Override
-         public void onError(final String reason){
+         public void onError(final String reason) {
                // Do something
          }
 
          @Override
-         public void onImagesChosen(final ChosenImages images){
+         public void onImagesChosen(final ChosenImages images) {
                // Do something
          }
 });
@@ -28,19 +28,19 @@ For triggering multiple selection:
 * For taking a snap using the device's camera
 ```java
 ImageChooserManager imageChooserManager = new ImageChooserManager(this, ChooserType.REQUEST_CAPTURE_PICTURE);
-imageChooserManager.setImageChooserListener(new ImageChooserListener(){
+imageChooserManager.setImageChooserListener(new ImageChooserListener() {
          @Override
          public void onImageChosen(final ChosenImage image) {
                // Do something
          }
  
          @Override
-         public void onError(final String reason){
+         public void onError(final String reason) {
                // Do something
          }
 
          @Override
-         public void onImagesChosen(final ChosenImages images){
+         public void onImagesChosen(final ChosenImages images) {
                // Do nothing
          }
 });
@@ -50,19 +50,19 @@ imageChooserManager.setImageChooserListener(new ImageChooserListener(){
 * For choosing a video - Single video
 ```java
 VideoChooserManager videoChooserManager = new VideoChooserManager(this, ChooserType.REQUEST_PICK_VIDEO);
-videoChooserManager.setVideoChooserListener(new VideoChooserListener(){
+videoChooserManager.setVideoChooserListener(new VideoChooserListener() {
          @Override
          public void onVideoChosen(final ChosenVideo video) {
                // Do something
          }
  
          @Override
-         public void onError(final String reason){
+         public void onError(final String reason) {
                // Do something
          }
 
          @Override
-         public void onVideosChosen(final ChosenVideos videos){
+         public void onVideosChosen(final ChosenVideos videos) {
                // Do something
          }
 });
@@ -76,19 +76,19 @@ For triggering multiple selection:
 * For taking a video using the device's camera
 ```java
 VideoChooserManager videoChooserManager = new VideoChooserManager(this, ChooserType.REQUEST_CAPTURE_VIDEO);
-videoChooserManager.setVideoChooserListener(new VideoChooserListener(){
+videoChooserManager.setVideoChooserListener(new VideoChooserListener() {
          @Override
          public void onVideoChosen(final ChosenVideo video) {
                // Do something
          }
  
          @Override
-         public void onError(final String reason){
+         public void onError(final String reason) {
                // Do something
          }
 
          @Override
-         public void onVideosChosen(final ChosenVideos videos){
+         public void onVideosChosen(final ChosenVideos videos) {
                // Do nothing
          }
 });
