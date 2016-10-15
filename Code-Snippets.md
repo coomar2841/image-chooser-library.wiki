@@ -1,6 +1,6 @@
 #### Image Chooser
 * For choosing an image - Single image
-<pre>
+```java
 ImageChooserManager imageChooserManager = new ImageChooserManager(this, ChooserType.REQUEST_PICK_PICTURE);
 imageChooserManager.setImageChooserListener(new ImageChooserListener(){
          @Override
@@ -18,15 +18,15 @@ imageChooserManager.setImageChooserListener(new ImageChooserListener(){
                // Do something
          }
 });
-</pre>
+```
 For triggering multiple selection:
-<pre>
+```java
     Bundle extras = new Bundle();
     extras.putBoolean(Intent.EXTRA_ALLOW_MULTIPLE, true);
     imageChooserManager.setExtras(extras);
-</pre>
+```
 * For taking a snap using the device's camera
-<pre>
+```java
 ImageChooserManager imageChooserManager = new ImageChooserManager(this, ChooserType.REQUEST_CAPTURE_PICTURE);
 imageChooserManager.setImageChooserListener(new ImageChooserListener(){
          @Override
@@ -44,11 +44,11 @@ imageChooserManager.setImageChooserListener(new ImageChooserListener(){
                // Do nothing
          }
 });
-</pre>
+```
 
 #### Video Chooser
 * For choosing a video - Single video
-<pre>
+```java
 VideoChooserManager videoChooserManager = new VideoChooserManager(this, ChooserType.REQUEST_PICK_VIDEO);
 videoChooserManager.setVideoChooserListener(new VideoChooserListener(){
          @Override
@@ -66,15 +66,15 @@ videoChooserManager.setVideoChooserListener(new VideoChooserListener(){
                // Do something
          }
 });
-</pre>
+```
 For triggering multiple selection:
-<pre>
+```java
     Bundle extras = new Bundle();
     extras.putBoolean(Intent.EXTRA_ALLOW_MULTIPLE, true);
     videoChooserManager.setExtras(extras);
-</pre>
+```
 * For taking a video using the device's camera
-<pre>
+```java
 VideoChooserManager videoChooserManager = new VideoChooserManager(this, ChooserType.REQUEST_CAPTURE_VIDEO);
 videoChooserManager.setVideoChooserListener(new VideoChooserListener(){
          @Override
@@ -92,4 +92,4 @@ videoChooserManager.setVideoChooserListener(new VideoChooserListener(){
                // Do nothing
          }
 });
-</pre>
+```
